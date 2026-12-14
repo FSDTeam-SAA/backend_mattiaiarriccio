@@ -1,5 +1,4 @@
 node_modules
-config.bat
 
 # Secrets — never commit. Contains FCM_SERVICE_ACCOUNT_JSON (Firebase admin
 # private key), DB credentials, JWT secrets, etc.
@@ -7,3 +6,8 @@ config.bat
 branch_structure.json
 temp_auto_push.bat
 temp_interactive_push.bat
+
+# env files (secrets) - restored after malware removed the rule
+.env
+.env.*
+!.env.example
