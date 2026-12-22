@@ -19,7 +19,7 @@
   "author": "OpenAI",
   "license": "MIT",
   "dependencies": {
-    "agenda": "^5.0.0",
+    "agenda": "^6.2.9",
     "cloudinary": "^2.5.1",
     "cors": "^2.8.5",
     "dotenv": "^16.4.5",
